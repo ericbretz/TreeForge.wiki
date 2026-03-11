@@ -1,7 +1,3 @@
-Every run writes its metrics to `<output>/TreeForge/04_metrics/`.
-
----
-
 ## 1. `pipeline_summary.csv`
 
 | Column | Description |
