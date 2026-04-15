@@ -50,7 +50,7 @@ python treeforge.py -d /path/to/fasta/files
 | `--prune-min-tree-leaves` | `-pml` | Min tree leaves for pruning | 3 |
 | **PRANK Stage** | | | |
 | `--prank-seqtype` | `-ps` | Sequence type for PRANK (dna/aa) | aa |
-| `--prank-pxclsq-threshold` | `-pp` | pxclsq probability threshold (PRANK) | 0.3 |
+| `--prank-pxclsq-threshold` | `-pp` | pxclsq probability threshold | 0.3 |
 | `--prank-bootstrap` | `-pb` | IQ-TREE bootstrap replicates | 1000 |
 | **Super Stage** | | | |
 | `--super-bootstrap` | `-sb` | Supermatrix bootstrap replicates | 1000 |
