@@ -36,7 +36,7 @@ python treeforge.py -d /path/to/fasta/files
 | `--tree-relative-cutoff` | `-tr` | Relative cutoff for trimming tips | 0.2 |
 | `--tree-absolute-cutoff` | `-ta` | Absolute cutoff for trimming tips | 0.3 |
 | `--tree-branch-cutoff` | `-tb` | Branch cutoff for cutting branches | 0.02 |
-| `--tree-mask-paralogs` | `-tm` | Mask paraphyletic tips (y/n) | n |
+| `--tree-mask-paralogs` | `-tm` | Mask paraphyletic tips | False |
 | `--tree-outlier-ratio` | `-to` | Ratio threshold for outlier detection | 20.0 |
 | `--tree-max-trim-iterations` | `-ti` | Maximum trimming iterations | 10 |
 | `--tree-min-subtree-taxa` | `-ts` | Minimum taxa for valid subtrees | 4 |
