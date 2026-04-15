@@ -8,7 +8,7 @@
 - PHYX
 - MMseqs2
 - vsearch
-- Python (>=3.7) with:
+- Python (>=3.7)
 
 #### Ubuntu/Debian:
 ```bash
