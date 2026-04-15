@@ -29,7 +29,7 @@ python treeforge.py -d /path/to/fasta/files
 | `--mcl-min-seq-length` | `-ml` | Minimum sequence length | 300 |
 | **MAFFT Stage** | | | |
 | `--mafft-maxiter` | `-mm` | MAFFT max iterations | 1000 |
-| `--mafft-pxclsq-threshold` | `-mx` | pxclsq probability threshold (MAFFT) | 0.1 |
+| `--mafft-pxclsq-threshold` | `-mx` | pxclsq probability threshold | 0.1 |
 | `--mafft-thread-divisor` | `-md` | Thread division factor | 4 |
 | **Tree Stage** | | | |
 | `--tree-start-from-prev` | `-tg` | Use previous iteration's trees as IQ-TREE starting trees | False |
